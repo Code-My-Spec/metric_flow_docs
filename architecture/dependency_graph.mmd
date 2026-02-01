@@ -14,3 +14,35 @@ metricflowweb_pagecontroller[MetricFlowWeb.PageController]
 metricflowweb_pagehtml[MetricFlowWeb.PageHTML]
 metricflowweb_router[MetricFlowWeb.Router]
 metricflowweb_telemetry[MetricFlowWeb.Telemetry]
+metricflow_accounts[MetricFlow.Accounts]
+metricflow_authorization[MetricFlow.Authorization]
+metricflow_invitations[MetricFlow.Invitations]
+metricflow_userpreferences[MetricFlow.UserPreferences]
+metricflow_users[MetricFlow.Users]
+metricflowweb_userauth[MetricFlowWeb.UserAuth]
+metricflowweb_usersessioncontroller[MetricFlowWeb.UserSessionController]
+metricflow_integrations[MetricFlow.Integrations]
+metricflow_vault[MetricFlow.Vault]
+metricflow_datasync[MetricFlow.DataSync]
+metricflow_agencies[MetricFlow.Agencies]
+metricflow_correlations[MetricFlow.Correlations]
+metricflow_metrics[MetricFlow.Metrics]
+metricflow_ai[MetricFlow.Ai]
+metricflow_dashboards[MetricFlow.Dashboards]
+metricflowweb --> metricflow_ai
+metricflowweb --> metricflow_dashboards
+metricflowweb --> metricflow_integrations
+metricflowweb --> metricflow_correlations
+metricflowweb --> metricflow_datasync
+metricflow_datasync --> metricflow_integrations
+metricflow_datasync --> metricflow_metrics
+metricflow_agencies --> metricflow_accounts
+metricflowweb --> metricflow_accounts
+metricflowweb --> metricflow_metrics
+metricflowweb --> metricflow_invitations
+metricflow_correlations --> metricflow_metrics
+metricflowweb --> metricflow_agencies
+metricflow_ai --> metricflow_metrics
+metricflow_ai --> metricflow_correlations
+metricflow_ai --> metricflow_dashboards
+metricflow_dashboards --> metricflow_metrics
